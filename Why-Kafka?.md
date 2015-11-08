@@ -33,11 +33,14 @@ Kafka maintains the supply of tweets into categories. Like any normal book selle
 Reason is because of Replication. Yes, Kafka replicates Topics across multiple nodes. Kafka partitions the topics and replicates them across multiple nodes, making it distributed. And also making it more reliable. Reliability ensures Replication of data, support to multiple subscribers, and automatically balancing consumers in case of failure.
 
 **Topics in Kafka**
+
 Kafka is built as a novel messaging system for log processing. There are several nice uses using partitions in Kafka Cluster. We don't want to store all our data in one just instance and put all the load on that poor instance. Instead, the better option would be having multiple instances so that we have reliability and also most importantly parallel processing. All this is because to increase the throughput. More instances is directly proportional to higher chance of more throughput. 
 
 **Topics At Work**
+
 When a publisher sends messages, each message is attached with a key and the rule is that Messages having the same key belong to the same partition. Hereby the producer assures that all messages with the same key arrive at the same partition. Again each topic maintains a partitioned logs. The messages in the partitions are attached with an id which is identified as the Offset to uniquely identify each message inside the partition.
 
 **Retention of DATA within Kafka**
+
 The Kafka cluster retains all published messages—whether or not they have been consumed—for a configurable period of time. For example if the log retention is set to two days, then for the two days after a message is published it is available for consumption, after which it will be discarded to free up space. Kafka's performance is effectively constant with respect to data size so retaining lots of data is not a problem.
 
