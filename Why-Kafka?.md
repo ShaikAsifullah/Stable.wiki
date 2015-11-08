@@ -18,7 +18,7 @@ Kafka is just a term for a cluster of Servers where each server is a broker. Pro
 
 **Now in Kafka's terms**
 
-Kafka maintains the supply of tweets into categories. Like any normal book seller do. Sorting the books he got so as to provide the books to the customers easily with out the need to find through all the books he had. Kafka categorizes messages into TOPICS. And Consumers subscribe to those TOPICS. Now we can happily call consumers as subscribers in KAFKA system.
+Kafka maintains the supply of tweets into categories. Like any normal book seller do. Sorting the books he got so as to provide the books to the customers easily with out the need to find through all the books he had. Kafka categorizes messages into TOPICS. And Consumers subscribe to those TOPICS. Now we can happily call consumers as subscribers in KAFKA system. And this also implies Kafka also helps in improving the latency.
 
 **Terms to know before attending KAFKA meetings**
 
