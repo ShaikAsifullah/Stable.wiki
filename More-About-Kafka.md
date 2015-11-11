@@ -3,10 +3,15 @@ Kafka provides seamless integration with producers and consumers without blockin
 **So, Apache Kafka is a**
 
 1.Open Source
+
 2.Distributed
+
 3.Partitioned
+
 4.Replicated
+
 5.Publish Subscribe 
+
 Messaging system
 
 **Why Kafka**
