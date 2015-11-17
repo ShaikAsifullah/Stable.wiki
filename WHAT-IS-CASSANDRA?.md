@@ -7,4 +7,5 @@
 5. And those servers can be spread across multiple data centers
 6. Based on Amazon Dynamo and Google Big Tables
 7. And the most important Linear Scalability that means we can add more and more nodes but we still can have top performance
+8. And also Fault Tolerance, which means that all the nodes are equal and share no special features. It is unlike the Master Node System, which when master node goes down, entire data is down. Here in Cassandra, No Such case is present
 
