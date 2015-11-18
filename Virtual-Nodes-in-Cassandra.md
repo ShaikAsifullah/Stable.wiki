@@ -1,0 +1,5 @@
+### What are Virtual Nodes?
+
+Virtual Nodes are an alternative way to assign token ranges to nodes and now it is default in Cassandra. With Virtual nodes, instead of node being responsible for one token range, it is instead responsible for many small token ranges(usually 256 of them). More clearly, each node is responsible for 256 small ranges/slices. Virtual nodes assign a high number of ranges to a powerful computer(say 512) and low number of ranges to a less powerful computer say 128.
+
+VNodes (Virtual Nodes) are created so that it will be easy to add new nodes to the cluster still maintaining the cluster balanced. When a new node is added, it receives many small range tokens from the existing nodes in order to maintain the whole cluster balanced. With the old way, of static token ranges, it was common to double the number of nodes so that the end point of the new node is half the value of the surrounding existing nodes. But it will be a problem because doubling will creates many redundant nodes which is definitely a costly affair.
